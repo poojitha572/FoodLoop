@@ -14,19 +14,23 @@ Large amounts of edible food go to waste while many communities struggle with fo
 - **Food Listings:** Providers can create and manage surplus food listings.
 - **Food Requests:** NGOs can browse available food and submit requests.
 - **Real-Time Communication:** WebSocket-based communication.
-- **Map Integration:** Location-based food discovery using Leaflet.
+- **Map Integration:** Location-based food discovery using Leaflet and OpenStreetMap.
+- **Geocoding:** Converts location searches into geographic coordinates.
 - **Database Management:** Stores application data using SQLite.
 
 ## 🛠️ Tech Stack
 
 | Component | Technology |
 |---|---|
-| Frontend | React |
+| Frontend | React 19 |
+| Build Tool | Vite |
 | Backend | Python, FastAPI |
 | Database | SQLite |
-| Maps | Leaflet |
+| Maps | Leaflet, React Leaflet, OpenStreetMap |
 | Real-Time Communication | WebSockets |
-| Development Tools | VS Code, Git, GitHub |
+| Authentication | pwdlib |
+| Code Linting | Oxlint |
+| Version Control | Git, GitHub |
 
 ## 📁 Project Structure
 
@@ -55,44 +59,98 @@ FoodLoop/
 - Node.js and npm
 - Git
 
-### 1. Clone the repository
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/poojitha572/FoodLoop.git
 cd FoodLoop
 ```
 
-### 2. Set up the backend
+### 2. Set Up the Backend
+
+Navigate to the backend directory:
 
 ```bash
 cd backend
+```
+
+Create a virtual environment:
+
+```bash
 python -m venv .venv
 ```
 
-Activate the virtual environment:
+Activate it on Windows:
 
-**Windows:**
 ```bash
 .venv\Scripts\activate
 ```
 
-Install the backend dependencies required by the project, then start the FastAPI server:
+Install the required dependencies:
+
+```bash
+pip install fastapi "uvicorn[standard]" "pwdlib[argon2]"
+```
+
+Start the backend server:
 
 ```bash
 uvicorn main:app --reload
 ```
 
-### 3. Set up the frontend
+The backend runs at:
 
-Open another terminal:
+`http://127.0.0.1:8000`
+
+Interactive API documentation:
+
+`http://127.0.0.1:8000/docs`
+
+### 3. Set Up the Frontend
+
+Open a separate terminal and navigate to the frontend directory:
 
 ```bash
 cd frontend
+```
+
+Install dependencies:
+
+```bash
 npm install
+```
+
+Start the development server:
+
+```bash
 npm run dev
 ```
 
 Open the local URL displayed by Vite in your browser.
+
+### 4. Additional Frontend Commands
+
+Build the frontend for production:
+
+```bash
+npm run build
+```
+
+Run code linting:
+
+```bash
+npm run lint
+```
+
+## 🔗 Application Communication
+
+The React frontend communicates with the FastAPI backend through HTTP requests and WebSocket connections.
+
+- **REST API:** `http://127.0.0.1:8000`
+- **WebSocket:** `ws://127.0.0.1:8000/ws`
+- **Geocoding:** OpenStreetMap Nominatim
+
+The frontend and backend should both be running locally during development.
 
 ## 🌱 Project Goal
 
