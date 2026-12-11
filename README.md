@@ -170,7 +170,7 @@ FoodLoop aims to encourage responsible food distribution, reduce avoidable food 
 
 ![FoodLoop Screenshot 3](screenshots/foodloop-3.png)
 
-![FoodLoop Screenshot 4](screenshots/foodloop-4.png)
-
 ![FoodLoop Screenshot 5](screenshots/foodloop-5.png)
+
+![FoodLoop Screenshot 4](screenshots/foodloop-4.png)
 
