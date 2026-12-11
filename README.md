@@ -159,3 +159,18 @@ FoodLoop aims to encourage responsible food distribution, reduce avoidable food 
 ---
 
 **Developed as a student project.**
+
+## ?? Application Screenshots
+
+### FoodLoop Interface
+
+![FoodLoop Screenshot 1](screenshots/foodloop-1.png)
+
+![FoodLoop Screenshot 2](screenshots/foodloop-2.png)
+
+![FoodLoop Screenshot 3](screenshots/foodloop-3.png)
+
+![FoodLoop Screenshot 4](screenshots/foodloop-4.png)
+
+![FoodLoop Screenshot 5](screenshots/foodloop-5.png)
+
